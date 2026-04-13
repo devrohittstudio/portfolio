@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>DevRohitt Studio | 3D Portfolio</title>
+  <!-- Google Fonts & Three.js CDN & Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 3D Canvas Background (Three.js) -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <i class="fas fa-cube"></i>
+        <span>DevRohitt Studio</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-star"></i> Next-Gen 3D Experiences
+        </div>
+        <h1 class="glow-text">I Build Modern <span class="gradient-text">3D Websites</span></h1>
+        <p class="hero-sub">I help businesses grow with stunning, immersive websites that convert.</p>
+        <div class="hero-buttons">
+          <button class="btn-primary glow-btn" id="hireMeBtn">Hire Me <i class="fas fa-arrow-right"></i></button>
+          <button class="btn-outline" id="viewWorkBtn">View Work <i class="fas fa-arrow-down"></i></button>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <span>Scroll</span>
+        <div class="mouse"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-user-astronaut"></i> About Me</span>
+          <h2>Crafting Digital <span class="gradient-text">Masterpieces</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I'm a creative front-end architect with 5+ years of experience building high-performance, visually stunning web experiences. I blend cutting-edge 3D visuals with clean code to deliver premium digital products.</p>
+            <div class="skills">
+              <div class="skill-tag"><i class="fab fa-html5"></i> HTML5</div>
+              <div class="skill-tag"><i class="fab fa-css3-alt"></i> CSS3</div>
+              <div class="skill-tag"><i class="fab fa-js"></i> JavaScript (ES6+)</div>
+              <div class="skill-tag"><i class="fas fa-cube"></i> Three.js</div>
+              <div class="skill-tag"><i class="fab fa-react"></i> React</div>
+              <div class="skill-tag"><i class="fas fa-magic"></i> GSAP</div>
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card"><span class="stat-num">50+</span><span>Projects Shipped</span></div>
+            <div class="stat-card"><span class="stat-num">100%</span><span>Client Satisfaction</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION (4 cards with tilt) -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-cogs"></i> What I Do</span>
+          <h2>Premium <span class="gradient-text">Services</span></h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card tilt-card" data-tilt>
+            <div class="service-icon"><i class="fas fa-palette"></i></div>
+            <h3>Website Design</h3>
+            <p>Stunning UI/UX with modern aesthetics & smooth micro-interactions.</p>
+          </div>
+          <div class="service-card tilt-card" data-tilt>
+            <div class="service-icon"><i class="fas fa-bolt"></i></div>
+            <h3>Landing Page</h3>
+            <p>High-converting, lightning-fast landing pages tailored for campaigns.</p>
+          </div>
+          <div class="service-card tilt-card" data-tilt>
+            <div class="service-icon"><i class="fas fa-building"></i></div>
+            <h3>Business Website</h3>
+            <p>Professional corporate websites that build trust and authority.</p>
+          </div>
+          <div class="service-card tilt-card" data-tilt>
+            <div class="service-icon"><i class="fas fa-folder-open"></i></div>
+            <h3>Portfolio Website</h3>
+            <p>Creative portfolios to showcase your work like a pro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-th-large"></i> Recent Work</span>
+          <h2>Featured <span class="gradient-text">Projects</span></h2>
+        </div>
+        <div class="portfolio-grid">
+          <div class="portfolio-card">
+            <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=400&fit=crop');"></div>
+            <div class="portfolio-info">
+              <h3>Galactic Bank</h3>
+              <p>Interactive 3D banking concept with WebGL immersion.</p>
+            </div>
+          </div>
+          <div class="portfolio-card">
+            <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&h=400&fit=crop');"></div>
+            <div class="portfolio-info">
+              <h3>Neo Studio</h3>
+              <p>Creative agency site with dynamic cursor and smooth transitions.</p>
+            </div>
+          </div>
+          <div class="portfolio-card">
+            <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop');"></div>
+            <div class="portfolio-info">
+              <h3>Flux Dashboard</h3>
+              <p>Glassmorphism admin panel with real-time data visualization.</p>
+            </div>
+          </div>
+          <div class="portfolio-card">
+            <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop');"></div>
+            <div class="portfolio-info">
+              <h3>Quantum Store</h3>
+              <p>E-commerce with micro-animations and futuristic UI.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL SECTION -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-comment-dots"></i> Kind Words</span>
+          <h2>Client <span class="gradient-text">Testimonials</span></h2>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card">
+            <div class="quote"><i class="fas fa-quote-left"></i></div>
+            <p>Absolutely stunning work! The 3D visuals and performance exceeded our expectations. Best developer I've ever worked with.</p>
+            <h4>— Sarah Johnson</h4>
+            <span>CEO, LuminaTech</span>
+          </div>
+          <div class="testimonial-card">
+            <div class="quote"><i class="fas fa-quote-left"></i></div>
+            <p>DevRohitt Studio delivered a modern portfolio that skyrocketed my brand. The attention to detail is unmatched. 10/10!</p>
+            <h4>— Marcus Chen</h4>
+            <span>Creative Director</span>
+          </div>
+          <div class="testimonial-card">
+            <div class="quote"><i class="fas fa-quote-left"></i></div>
+            <p>Incredible responsiveness and creativity. The site loads fast and looks premium. Will hire again for future projects.</p>
+            <h4>— Elena Rossi</h4>
+            <span>Founder, Artisan Co.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- PRICING SECTION (3 plans) -->
+<section id="pricing" class="pricing">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag"><i class="fas fa-tag"></i> Pricing Plans</span>
+      <h2>Choose Your <span class="gradient-text">Package</span></h2>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3>Basic</h3>
+        <div class="price">Rs 1,999</div>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> 1 Page Website</li>
+          <li><i class="fas fa-check-circle"></i> Responsive Design</li>
+          <li><i class="fas fa-check-circle"></i> Basic Animations</li>
+          <li><i class="fas fa-times-circle"></i> 3D Elements</li>
+        </ul>
+        <button class="btn-plan">Get Started</button>
+      </div>
+      <div class="pricing-card featured">
+        <div class="popular-badge"><i class="fas fa-fire"></i> MOST POPULAR</div>
+        <h3>Standard</h3>
+        <div class="price">Rs 4,999</div>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> Up to 5 Pages</li>
+          <li><i class="fas fa-check-circle"></i> Premium Glassmorphism</li>
+          <li><i class="fas fa-check-circle"></i> 3D Interactive Elements</li>
+          <li><i class="fas fa-check-circle"></i> SEO Optimized</li>
+        </ul>
+        <button class="btn-plan primary-plan">Choose Plan</button>
+      </div>
+      <div class="pricing-card">
+        <h3>Premium</h3>
+        <div class="price">Rs 9,999</div>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> Unlimited Pages</li>
+          <li><i class="fas fa-check-circle"></i> Custom Three.js Scenes</li>
+          <li><i class="fas fa-check-circle"></i> Priority Support</li>
+          <li><i class="fas fa-check-circle"></i> Lifetime Updates</li>
+        </ul>
+        <button class="btn-plan">Get Premium</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- CONTACT SECTION + WhatsApp button -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-envelope"></i> Get In Touch</span>
+          <h2>Let's Work <span class="gradient-text">Together</span></h2>
+        </div>
+        <div class="contact-wrapper">
+          <form id="contactForm" class="contact-form">
+            <div class="input-group">
+              <i class="fas fa-user input-icon"></i>
+              <input type="text" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="input-group">
+              <i class="fas fa-envelope input-icon"></i>
+              <input type="email" id="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-group">
+              <i class="fas fa-comment input-icon"></i>
+              <textarea id="message" rows="5" placeholder="Tell me about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary glow-btn w-full">Send Message <i class="fas fa-paper-plane"></i></button>
+          </form>
+          <div class="contact-info">
+            <p><i class="fas fa-globe"></i> Based Worldwide — Remote Friendly</p>
+            <p><i class="fas fa-envelope"></i> hello@devrohittstudio.dev</p>
+            <a href="https://wa.me/917909366731?text=Hello%20I%20want%20to%20hire%20you%20for%20my%20website%20project" id="whatsappBtn" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> WhatsApp Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><i class="far fa-copyright"></i> 2025 DevRohitt Studio — 3D Interactive Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
